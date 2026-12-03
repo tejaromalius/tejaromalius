@@ -161,7 +161,7 @@ def render_registry(selected):
     used_paths = set()
     number = 0
     for owner, heading, accent, repos in selected:
-        blocks.append(f'\n<sub><a href="https://github.com/{owner}"><code>{heading}</code></a></sub>\n')
+        blocks.append(f'\n#### [`{heading}`](https://github.com/{owner})\n')
         blocks.append('<table><tbody>')
         for i in range(0,len(repos),2):
             blocks.append('<tr>')

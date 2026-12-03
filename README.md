@@ -4,13 +4,14 @@
 
 </div>
 
-<sub><code>OPERATOR</code></sub>
+#### `OPERATOR`
 
-**Ilia Tayefi** · Full-stack engineering, .NET, DevOps, and ML research · Izmir, Türkiye.<br />
-<sub>I build things, benchmark ideas, work on developer tooling, and occasionally make software just because the idea is entertaining.</sub>
+**Ilia Tayefi** · Full-stack engineering, .NET, DevOps, and ML research · Izmir, Türkiye.
+
+I build things, benchmark ideas, work on developer tooling, and occasionally make software just because the idea is entertaining.
 
 <!-- REPOSITORY_REGISTRY:START -->
-<sub><a href="https://github.com/tejaromalius-labs"><code>LABS · SYSTEMS &amp; RESEARCH</code></a></sub>
+#### [`LABS · SYSTEMS & RESEARCH`](https://github.com/tejaromalius-labs)
 
 <table><tbody>
 <tr>
@@ -23,7 +24,7 @@
 </tr>
 </tbody></table>
 
-<sub><a href="https://github.com/tejaromalius-contributes"><code>CONTRIBUTES · OPEN SOURCE</code></a></sub>
+#### [`CONTRIBUTES · OPEN SOURCE`](https://github.com/tejaromalius-contributes)
 
 <table><tbody>
 <tr>
@@ -32,7 +33,7 @@
 </tr>
 </tbody></table>
 
-<sub><a href="https://github.com/tejaromalius-snax"><code>SNAX · UTILITIES</code></a></sub>
+#### [`SNAX · UTILITIES`](https://github.com/tejaromalius-snax)
 
 <table><tbody>
 <tr>
@@ -46,6 +47,6 @@
 </tbody></table>
 <!-- REPOSITORY_REGISTRY:END -->
 
-<sub><code>STACK</code></sub>
+#### `STACK`
 
-<sub>Rust · Go · C# / .NET · Python · TypeScript · React · Flutter · Dart · Angular · Postgres · SQLite · Redis · Docker · Git</sub>
+Rust · Go · C# / .NET · Python · TypeScript · React · Flutter · Dart · Angular · Postgres · SQLite · Redis · Docker · Git
