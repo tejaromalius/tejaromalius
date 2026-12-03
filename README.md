@@ -26,12 +26,7 @@ I build things, benchmark ideas, work on developer tooling, and occasionally mak
 
 #### [`CONTRIBUTES · OPEN SOURCE`](https://github.com/tejaromalius-contributes)
 
-<table><tbody>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/tejaromalius-contributes/Adaptive-Tab-Bar-Colour-Asus-Edition"><img src="./assets/projects/tejaromalius-contributes--Adaptive-Tab-Bar-Colour-Asus-Edition.svg" alt="Adaptive-Tab-Bar-Colour-Asus-Edition: Changes the colour of Firefox theme and Asus laptop&#x27;s keyboard to match the website’s appearance" width="100%" /></a></td>
-<td width="50%"></td>
-</tr>
-</tbody></table>
+<a href="https://github.com/tejaromalius-contributes/Adaptive-Tab-Bar-Colour-Asus-Edition"><img src="./assets/projects/tejaromalius-contributes--Adaptive-Tab-Bar-Colour-Asus-Edition.svg" alt="Adaptive-Tab-Bar-Colour-Asus-Edition: Changes the colour of Firefox theme and Asus laptop&#x27;s keyboard to match the website’s appearance" width="49%" /></a>
 
 #### [`SNAX · UTILITIES`](https://github.com/tejaromalius-snax)
 

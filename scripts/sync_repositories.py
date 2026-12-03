@@ -162,6 +162,16 @@ def render_registry(selected):
     number = 0
     for owner, heading, accent, repos in selected:
         blocks.append(f'\n#### [`{heading}`](https://github.com/{owner})\n')
+        if len(repos) == 1:
+            repo = repos[0]
+            number += 1
+            card = make_card(repo, accent, number)
+            used_paths.add(card)
+            src = card.relative_to(ROOT).as_posix()
+            title = html.escape(repo['name'], quote=True)
+            descr = html.escape(repo['description'], quote=True)
+            blocks.append(f'<a href="{repo["url"]}"><img src="./{src}" alt="{title}: {descr}" width="49%" /></a>')
+            continue
         blocks.append('<table><tbody>')
         for i in range(0,len(repos),2):
             blocks.append('<tr>')
