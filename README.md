@@ -11,7 +11,8 @@
 I build things, benchmark ideas, work on developer tooling, and occasionally make software just because the idea is entertaining.
 
 <!-- REPOSITORY_REGISTRY:START -->
-#### [`LABS · SYSTEMS & RESEARCH`](https://github.com/tejaromalius-labs)
+
+#### [`LABS · SYSTEMS &amp; RESEARCH`](https://github.com/tejaromalius-labs)
 
 <table><tbody>
 <tr>
